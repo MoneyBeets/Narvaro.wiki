@@ -1,1 +1,1 @@
-Narvaro - An Attendance Manager
+Money Beets, Inc. -- Those are the Money Beets.
