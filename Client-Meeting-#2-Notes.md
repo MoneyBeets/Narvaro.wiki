@@ -1,4 +1,4 @@
-Priorities List:
+#### Priorities List:
 
  - Store attendance data (entered on a monthly basis)
 
@@ -22,6 +22,8 @@ Priorities List:
  - possibly try to find a way to store or import old data (?)
 
 -----------------------------------------------------
+
+#### General Notes:
 
  - All data currently is on a shared network drive
 
