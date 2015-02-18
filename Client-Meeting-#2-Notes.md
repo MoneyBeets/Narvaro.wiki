@@ -23,6 +23,6 @@ Priorities List:
 
 -----------------------------------------------------
 
-All data currently is on a shared network drive
+ - All data currently is on a shared network drive
 
-All current spreadsheets are password protected -- going to be difficult to automate some sort of import.
+ - All current spreadsheets are password protected -- going to be difficult to automate some sort of import.
