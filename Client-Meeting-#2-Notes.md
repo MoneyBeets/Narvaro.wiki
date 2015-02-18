@@ -20,3 +20,9 @@ Priorities List:
     - field agents enter data on remote station, admin account reviews and approves then merges into database
 
  - possibly try to find a way to store or import old data (?)
+
+-----------------------------------------------------
+
+All data currently is on a shared network drive
+
+All current spreadsheets are password protected -- going to be difficult to automate some sort of import.
