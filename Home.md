@@ -1,6 +1,9 @@
-Welcome to the Narvaro wiki!</br></br>
+Welcome to the Narvaro wiki!
 
-Contacts:</br>
-allyson.hansen@parks.ca.gov</br>
-jason.bariel@parks.ca.gov</br>
-robbie.holcomb@parks.ca.gov</br>
+Contacts:
+
+allyson.hansen@parks.ca.gov
+
+jason.bariel@parks.ca.gov
+
+robbie.holcomb@parks.ca.gov
